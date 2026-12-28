@@ -1,0 +1,17 @@
+/TRENDS.xlsx
+/geo/*
+!/geo/.gitkeep
+/models/*
+!/models/.gitkeep
+/figures/*
+!/figures/.gitkeep
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.Rhistory
+.RData
+.DS_Store
+.idea/
+.vscode/
